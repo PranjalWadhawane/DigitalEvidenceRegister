@@ -1,0 +1,16 @@
+[
+    {
+        "evidence_id": "EVD002",
+        "given_by": "Cyber Security Department",
+        "received_by": "Forensic Analyst",
+        "timestamp": "2026-11-01T12:25:36.557891",
+        "purpose": "Evidence handover for forensic examination"
+    },
+    {
+        "evidence_id": "EVD002",
+        "given_by": "Cyber Security Department",
+        "received_by": "Forensic Analyst",
+        "timestamp": "2026-11-27T11:28:46.137281",
+        "purpose": "Evidence handover for examination"
+    }
+]

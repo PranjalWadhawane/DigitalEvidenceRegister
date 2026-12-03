@@ -1,0 +1,2 @@
+This is sample digital evidence file 002.
+Used for SHA-256 integrity verification.

@@ -1,0 +1,10 @@
+
+========== CUSTODY REPORT ==========
+
+Evidence ID: EVD002
+Given by: Cyber Security Department
+Received by: Forensic Analyst
+Timestamp: 2026-11-01T12:25:36.557891
+Purpose: Evidence handover for forensic examination
+
+====================================
